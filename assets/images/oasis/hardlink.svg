@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 386" width="640" height="386" role="img" aria-labelledby="t d">
+<title id="t">A hardlink gives one file two names</title>
+<desc id="d">The downloads folder and the TV folder both point at the same file on disk. For an example 4 gigabyte file, a copy uses 8 gigabytes and a hardlink uses 4.</desc>
+<style>
+  text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;fill:#1f1d1b;font-size:15px}
+  .h{font-size:18px;font-weight:700}.b{font-weight:600}.m{fill:#736c64}.c{text-anchor:middle}
+  .code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:14px}
+  .blue{fill:#1c5d99}.green{fill:#2f6f4e}.red{fill:#9c3d1f}
+  .card{fill:#fdfcfa;stroke:#d8d1c4;stroke-width:1.5}.soft{fill:#f5f2ec;stroke:#d8d1c4;stroke-width:1.5}
+  .room{fill:#e9f1ec;stroke:#2f6f4e;stroke-width:2}
+  .l{fill:none;stroke-width:3;stroke-linecap:round}
+  .lb{stroke:#1c5d99}.lg{stroke:#2f6f4e}.lr{stroke:#9c3d1f}.lm{stroke:#a59d92}
+  .flow{stroke-dasharray:2 9;animation:f 1s linear infinite}
+  @keyframes f{to{stroke-dashoffset:-11}}
+  @media (prefers-reduced-motion:reduce){.flow{animation:none}}
+</style>
+<rect width="640" height="386" fill="#fdfcfa"/>
+<rect x="24" y="24" width="270" height="70" rx="10" class="card"/>
+<text x="40" y="52" class="m">qBittorrent sees</text>
+<text x="40" y="76" class="code">downloads/episode.mkv</text>
+<rect x="346" y="24" width="270" height="70" rx="10" class="card"/>
+<text x="362" y="52" class="m">Jellyfin sees</text>
+<text x="362" y="76" class="code">tv/Show/episode.mkv</text>
+<path d="M159 98C159 140 250 130 280 158" class="l lb"/>
+<path d="M481 98C481 140 390 130 360 158" class="l lb"/>
+<path d="M230 176v56c0 13 40 22 90 22s90-9 90-22v-56" fill="#f4ebe5" stroke="#9c3d1f" stroke-width="2"/><ellipse cx="320" cy="176" rx="90" ry="20" fill="#fdfcfa" stroke="#9c3d1f" stroke-width="2"/>
+<text x="320" y="218" class="b c">One file on disk</text>
+<text x="320" y="239" class="m c">two names</text>
+<text x="24" y="308" class="b">Copy</text>
+<rect x="130" y="286" width="150" height="34" rx="6" fill="#736c64"/><text x="205.0" y="308" class="b c" style="fill:#fdfcfa">4 GB</text>
+<rect x="286" y="286" width="150" height="34" rx="6" fill="#736c64"/><text x="361.0" y="308" class="b c" style="fill:#fdfcfa">4 GB</text>
+<text x="452" y="308" class="m">8 GB used</text>
+<text x="24" y="354" class="b">Hardlink</text>
+<rect x="130" y="332" width="150" height="34" rx="6" fill="#2f6f4e"/><text x="205.0" y="354" class="b c" style="fill:#fdfcfa">4 GB</text>
+<text x="296" y="354" class="green b">4 GB used</text>
+</svg>

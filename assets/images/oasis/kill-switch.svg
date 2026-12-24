@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 376" width="640" height="376" role="img" aria-labelledby="t d">
+<title id="t">What happens when the VPN tunnel disappears</title>
+<desc id="d">With the tunnel up, qBittorrent and curl both leave through wg0. With the tunnel removed, qBittorrent stalls at zero bytes per second because it is bound to wg0, but curl leaves through eth0 on the normal home connection.</desc>
+<style>
+  text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;fill:#1f1d1b;font-size:15px}
+  .h{font-size:18px;font-weight:700}.b{font-weight:600}.m{fill:#736c64}.c{text-anchor:middle}
+  .code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:14px}
+  .blue{fill:#1c5d99}.green{fill:#2f6f4e}.red{fill:#9c3d1f}
+  .card{fill:#fdfcfa;stroke:#d8d1c4;stroke-width:1.5}.soft{fill:#f5f2ec;stroke:#d8d1c4;stroke-width:1.5}
+  .room{fill:#e9f1ec;stroke:#2f6f4e;stroke-width:2}
+  .l{fill:none;stroke-width:3;stroke-linecap:round}
+  .lb{stroke:#1c5d99}.lg{stroke:#2f6f4e}.lr{stroke:#9c3d1f}.lm{stroke:#a59d92}
+  .flow{stroke-dasharray:2 9;animation:f 1s linear infinite}
+  @keyframes f{to{stroke-dashoffset:-11}}
+  @media (prefers-reduced-motion:reduce){.flow{animation:none}}
+</style>
+<rect width="640" height="376" fill="#fdfcfa"/>
+<text x="24" y="34" class="h">Tunnel up</text>
+<rect x="24" y="54" width="140" height="44" rx="10" class="card"/>
+<text x="94" y="81" class="b c">qBittorrent</text>
+<rect x="24" y="120" width="140" height="44" rx="10" class="card"/>
+<text x="94" y="147" class="code c">curl</text>
+<rect x="262" y="54" width="110" height="44" rx="10" class="room"/>
+<text x="317" y="81" class="code c">wg0</text>
+<rect x="262" y="120" width="110" height="44" rx="10" class="soft"/>
+<text x="317" y="147" class="code c">eth0</text>
+<path d="M170 76H250" class="l lg flow"/>
+<path d="M247 69L256 76L247 83" class="l lg"/>
+<path d="M170 142C215 142 210 88 250 88" class="l lg flow"/>
+<path d="M378 76H438" class="l lg flow"/>
+<path d="M435 69L444 76L435 83" class="l lg"/>
+<text x="458" y="81" class="green b">Out through the VPN</text>
+<text x="458" y="147" class="m">Not used</text>
+<path d="M24 190H616" stroke="#e4dfd5" stroke-width="1.5"/>
+<text x="24" y="230" class="h">Tunnel pulled out on purpose</text>
+<rect x="24" y="250" width="140" height="44" rx="10" class="card"/>
+<text x="94" y="277" class="b c">qBittorrent</text>
+<rect x="24" y="316" width="140" height="44" rx="10" class="card"/>
+<text x="94" y="343" class="code c">curl</text>
+<rect x="262" y="250" width="110" height="44" rx="10" class="soft"/>
+<text x="317" y="277" class="code c">wg0</text>
+<rect x="262" y="316" width="110" height="44" rx="10" class="soft"/>
+<text x="317" y="343" class="code c">eth0</text>
+<path d="M170 272H214" class="l lm"/>
+<circle cx="228" cy="272" r="16" fill="#fdfcfa"/><path d="M219 263L237 281M237 263L219 281" class="l lr"/>
+<text x="390" y="268" class="green b">0 B/s. Transfers stall.</text>
+<text x="390" y="288" class="m">This is what I want.</text>
+<path d="M262 294L372 250" class="l lr"/>
+<path d="M170 338H250" class="l lr flow"/>
+<path d="M247 331L256 338L247 345" class="l lr"/>
+<text x="390" y="334" class="red b">Out through home internet</text>
+<text x="390" y="354" class="m">This is the surprise.</text>
+</svg>

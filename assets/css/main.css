@@ -578,6 +578,28 @@ button:focus-visible {
   border-radius: var(--radius);
 }
 
+.prose .diagram {
+  overflow-x: auto;
+}
+
+.prose .diagram img {
+  width: 100%;
+}
+
+.prose .diagram img[src$=".svg"] {
+  min-width: 32rem;
+}
+
+.prose figcaption {
+  position: sticky;
+  left: 0;
+  margin-top: 0.625rem;
+  color: var(--muted);
+  font-family: var(--font-sans);
+  font-size: 0.8125rem;
+  line-height: 1.5;
+}
+
 .prose strong {
   font-weight: 700;
 }

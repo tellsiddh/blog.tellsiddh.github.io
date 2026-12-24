@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 650" width="640" height="650" role="img" aria-labelledby="t d">
+<title id="t">The services on oasis drawn as rooms in a house</title>
+<desc id="d">My phone and laptop reach the house through Tailscale and arrive at Homepage. Inside are Jellyfin, Glances, and the Radarr, Sonarr and Bazarr group. A separate Mullvad room holds qBittorrent, Chromium and vpn-status, and its traffic leaves through the VPN.</desc>
+<style>
+  text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;fill:#1f1d1b;font-size:15px}
+  .h{font-size:18px;font-weight:700}.b{font-weight:600}.m{fill:#736c64}.c{text-anchor:middle}
+  .code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:14px}
+  .blue{fill:#1c5d99}.green{fill:#2f6f4e}.red{fill:#9c3d1f}
+  .card{fill:#fdfcfa;stroke:#d8d1c4;stroke-width:1.5}.soft{fill:#f5f2ec;stroke:#d8d1c4;stroke-width:1.5}
+  .room{fill:#e9f1ec;stroke:#2f6f4e;stroke-width:2}
+  .l{fill:none;stroke-width:3;stroke-linecap:round}
+  .lb{stroke:#1c5d99}.lg{stroke:#2f6f4e}.lr{stroke:#9c3d1f}.lm{stroke:#a59d92}
+  .flow{stroke-dasharray:2 9;animation:f 1s linear infinite}
+  @keyframes f{to{stroke-dashoffset:-11}}
+  @media (prefers-reduced-motion:reduce){.flow{animation:none}}
+</style>
+<rect width="640" height="650" fill="#fdfcfa"/>
+<rect x="212" y="18" width="30" height="52" rx="6" class="soft"/><circle cx="227" cy="62" r="2.5" fill="#736c64"/>
+<rect x="262" y="24" width="64" height="40" rx="5" class="soft"/><path d="M252 70h84" class="l lm"/>
+<text x="352" y="42" class="b">My phone and laptop,</text>
+<text x="352" y="62" class="m">wherever I am</text>
+<path d="M24 208L320 122L616 208Z" fill="#f4ebe5" stroke="#d8d1c4" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="40" y="208" width="560" height="352" class="soft"/>
+<text x="320" y="184" class="h c">oasis</text>
+<path d="M284 82V222" class="l lb flow"/>
+<path d="M277 217L284 226L291 217" class="l lb"/>
+<text x="300" y="106" class="blue b">Tailscale: a private tunnel to the house</text>
+<rect x="60" y="228" width="520" height="62" rx="10" class="card"/>
+<text x="76" y="254" class="h">Homepage</text>
+<text x="76" y="276" class="m">The front door. One page that links to every other room.</text>
+<rect x="60" y="306" width="250" height="88" rx="10" class="card"/>
+<text x="76" y="332" class="h">Jellyfin</text>
+<text x="76" y="354" class="m">The living room.</text>
+<text x="76" y="374" class="m">Plays movies, TV and music.</text>
+<rect x="330" y="306" width="250" height="88" rx="10" class="card"/>
+<text x="346" y="332" class="h">Glances</text>
+<text x="346" y="354" class="m">The smoke alarm. Watches</text>
+<text x="346" y="374" class="m">CPU, heat, disk and battery.</text>
+<rect x="60" y="410" width="250" height="132" rx="10" class="card"/>
+<text x="76" y="436" class="h">The librarians</text>
+<text x="76" y="462" class="">Radarr: movies</text>
+<text x="76" y="486" class="">Sonarr: TV shows</text>
+<text x="76" y="510" class="">Bazarr: subtitles</text>
+<rect x="330" y="410" width="250" height="132" rx="10" class="room"/>
+<text x="346" y="436" class="h green">The Mullvad room</text>
+<text x="346" y="462" class="">qBittorrent: downloads</text>
+<text x="346" y="486" class="">Chromium: private browser</text>
+<text x="346" y="510" class="">vpn-status: the VPN checker</text>
+<path d="M185 564V602" class="l lm flow"/>
+<path d="M178 597L185 606L192 597" class="l lm"/>
+<text x="185" y="630" class="m c">Regular home internet</text>
+<path d="M455 546V602" class="l lg flow"/>
+<path d="M448 597L455 606L462 597" class="l lg"/>
+<text x="455" y="630" class="green b c">Internet, through the VPN</text>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 186" width="640" height="186" role="img" aria-labelledby="t d">
+<title id="t">The five steps from request to watching</title>
+<desc id="d">Ask with Radarr or Sonarr, fetch with qBittorrent inside the VPN, shelve with a hardlink, caption with Bazarr, watch in Jellyfin.</desc>
+<style>
+  text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;fill:#1f1d1b;font-size:15px}
+  .h{font-size:18px;font-weight:700}.b{font-weight:600}.m{fill:#736c64}.c{text-anchor:middle}
+  .code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:14px}
+  .blue{fill:#1c5d99}.green{fill:#2f6f4e}.red{fill:#9c3d1f}
+  .card{fill:#fdfcfa;stroke:#d8d1c4;stroke-width:1.5}.soft{fill:#f5f2ec;stroke:#d8d1c4;stroke-width:1.5}
+  .room{fill:#e9f1ec;stroke:#2f6f4e;stroke-width:2}
+  .l{fill:none;stroke-width:3;stroke-linecap:round}
+  .lb{stroke:#1c5d99}.lg{stroke:#2f6f4e}.lr{stroke:#9c3d1f}.lm{stroke:#a59d92}
+  .flow{stroke-dasharray:2 9;animation:f 1s linear infinite}
+  @keyframes f{to{stroke-dashoffset:-11}}
+  @media (prefers-reduced-motion:reduce){.flow{animation:none}}
+</style>
+<rect width="640" height="186" fill="#fdfcfa"/>
+<path d="M102 60H146" class="l lb flow"/>
+<path d="M143 53L152 60L143 67" class="l lb"/>
+<circle cx="64" cy="60" r="31" class="soft"/>
+<g transform="translate(64 60)" fill="none" stroke="#9c3d1f" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M-10 -10h20v14h-11l-6 7v-7h-3z"/></g>
+<text x="64" y="120" class="h c">Ask</text>
+<text x="64" y="143" class="m c">Radarr, Sonarr</text>
+<path d="M230 60H274" class="l lb flow"/>
+<path d="M271 53L280 60L271 67" class="l lb"/>
+<circle cx="192" cy="60" r="31" class="room"/>
+<g transform="translate(192 60)" fill="none" stroke="#2f6f4e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M0 -12V5M-7 -2L0 5L7 -2M-11 11H11"/></g>
+<text x="192" y="120" class="h c">Fetch</text>
+<text x="192" y="143" class="m c">qBittorrent</text>
+<path d="M358 60H402" class="l lb flow"/>
+<path d="M399 53L408 60L399 67" class="l lb"/>
+<circle cx="320" cy="60" r="31" class="soft"/>
+<g transform="translate(320 60)" fill="none" stroke="#9c3d1f" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M-11 11H11M-8 11V-9M-2 11V-9M3 11L9 -8"/></g>
+<text x="320" y="120" class="h c">Shelve</text>
+<text x="320" y="143" class="m c">Hardlink</text>
+<path d="M486 60H530" class="l lb flow"/>
+<path d="M527 53L536 60L527 67" class="l lb"/>
+<circle cx="448" cy="60" r="31" class="soft"/>
+<g transform="translate(448 60)" fill="none" stroke="#9c3d1f" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="-13" y="-9" width="26" height="18" rx="3"/><path d="M-8 3h7M3 3h5"/></g>
+<text x="448" y="120" class="h c">Caption</text>
+<text x="448" y="143" class="m c">Bazarr</text>
+<circle cx="576" cy="60" r="31" class="soft"/>
+<g transform="translate(576 60)" fill="none" stroke="#9c3d1f" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M-6 -10L10 0L-6 10Z"/></g>
+<text x="576" y="120" class="h c">Watch</text>
+<text x="576" y="143" class="m c">Jellyfin</text>
+<text x="192" y="166" class="green c">inside the VPN</text>
+</svg>
